@@ -1,0 +1,23 @@
+Orbit 2.0.0 para uso local · Componentes independentes
+
+yt-dlp.exe 2026.12.12
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+O código principal usa Unlicense. O executável autônomo combina outras licenças, incluindo GPLv3+. Consulte a seção de licenças do projeto e o arquivo GPLv3.txt.
+
+Deno 2.9.9 para Windows x64
+https://github.com/denoland/deno/tree/v2.9.9
+MIT, conforme Deno.txt.
+
+FFmpeg N-130238-gbd505dec27-20261218 · build win64-lgpl-shared
+https://github.com/FFmpeg/FFmpeg/tree/bd505dec27
+https://github.com/FFmpeg-Builds/FFmpeg-Builds
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/latest
+O Orbit chama executáveis separados. O pacote original inclui a licença LGPLv3. O código-fonte desta compilação deve corresponder à revisão indicada e às bibliotecas utilizadas pelo projeto de builds. O endereço latest muda com o tempo.
+
+Ícones do catálogo
+Consulte AppIcons.txt para as origens e os hashes de cada recurso e PackageIcons.txt para os avisos do catálogo de terceiros.
+
+Os nomes e símbolos servem para identificar os aplicativos. Os direitos das marcas pertencem aos respectivos titulares. Consulte os avisos de licença e as orientações dos projetos antes de redistribuir.
+
+O ZIP inclui o código do Orbit, os textos de referência e os hashes dos pacotes desta compilação. Antes de distribuir publicamente o pacote combinado, reúna os códigos-fonte correspondentes dos componentes, seus avisos de dependências e confirme os direitos de uso das marcas.

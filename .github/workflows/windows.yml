@@ -1,0 +1,26 @@
+name: Windows
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: Obter o código
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Preparar Rust para Windows x64
+        run: rustup toolchain install stable-x86_64-pc-windows-gnu --profile minimal
+      - name: Testar o Orbit
+        run: cargo +stable-x86_64-pc-windows-gnu test --release --locked --bin orbit
+      - name: Compilar o aplicativo e as ferramentas
+        run: cargo +stable-x86_64-pc-windows-gnu build --release --locked --bins

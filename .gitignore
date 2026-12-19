@@ -1,0 +1,16 @@
+/target/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tmp
+.env
+.env.*
+.vs/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

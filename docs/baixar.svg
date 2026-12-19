@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48" role="img" aria-labelledby="t">
+  <title id="t">Baixar para Windows x64</title>
+  <defs>
+    <linearGradient id="b" x2="0%" y2="100%">
+      <stop stop-color="#2376ee"/>
+      <stop offset="1" stop-color="#165ed4"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="247" height="47" rx="23.5" fill="url(#b)" stroke="#4d94ff"/>
+  <g fill="none" stroke="#fff" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 14v13m-5-5 5 5 5-5m-13 6v2.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V28"/>
+  </g>
+  <text x="138" y="29.25" fill="white" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600" font-size="15" text-anchor="middle">Baixar para Windows x64</text>
+</svg>

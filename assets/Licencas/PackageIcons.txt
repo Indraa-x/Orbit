@@ -1,0 +1,42 @@
+THIRD-PARTY NOTICES
+===================
+
+This repository redistributes software icons and logos that are the property of their
+respective owners.
+
+All product names, logos, trademarks, and brands are the property of their respective owners.
+All company, product, and service names used in this repository are for identification purposes
+only. Use of these names, logos, and brands does not imply any affiliation with, sponsorship by,
+or endorsement by their respective owners.
+
+The icons are included solely to visually identify the corresponding software within the projects
+that consume this repository (e.g. Winhance — https://github.com/memstechtips/Winhance — and the
+Winhance website — https://winhance.net). This constitutes nominative fair use: no more of each
+mark is used than necessary to identify the product, and no endorsement is implied.
+
+Microsoft's Windows component icons (built-in Store apps, capabilities, and optional features)
+are intentionally not redistributed in this repository; they are resolved locally or from
+Microsoft-served sources. Microsoft's downloadable applications distributed via package managers
+(e.g. Visual Studio Code, PowerShell, PowerToys, Microsoft 365) are included on the same
+nominative-fair-use basis as every other third-party application.
+
+Per-icon identity (package-manager IDs, AppX identity, sha256) is recorded in `manifest.json`.
+
+ICONS8
+------
+
+The ExplorerPatcher icon (`icons/external/valinet.explorerpatcher.png`) is the "Windows
+Explorer" icon from the Icons8 Fluent set, used under Icons8's free license, which permits
+use with a link-back attribution:
+
+    Icon by Icons8 — https://icons8.com
+
+REMOVAL REQUESTS
+----------------
+
+If you are an individual or company that owns rights to a logo or icon in this repository and you
+would like it removed, please open an issue:
+
+    https://github.com/memstechtips/package-icons/issues
+
+The icon will be removed promptly on request.

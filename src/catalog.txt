@@ -1,0 +1,107 @@
+Internet|Google Chrome|Google.Chrome
+Internet|Firefox|Mozilla.Firefox
+Internet|Brave|Brave.Brave
+Internet|Opera GX|Opera.OperaGX
+Internet|Vivaldi|Vivaldi.Vivaldi
+Internet|Tor Browser|TorProject.TorBrowser
+Internet|Thunderbird|Mozilla.Thunderbird
+Internet|Microsoft Edge|Microsoft.Edge
+Jogos|Steam|Valve.Steam
+Jogos|Roblox|Roblox.Roblox
+Jogos|Roblox Studio|Roblox.RobloxStudio
+Jogos|Battle.net|Blizzard.BattleNet
+Jogos|Minecraft Launcher|Mojang.MinecraftLauncher
+Jogos|Parsec|Parsec.Parsec
+Jogos|Epic Games|EpicGames.EpicGamesLauncher
+Jogos|GOG Galaxy|GOG.Galaxy
+Jogos|Ubisoft Connect|Ubisoft.Connect
+Jogos|EA app|ElectronicArts.EADesktop
+Jogos|Prism Launcher|PrismLauncher.PrismLauncher
+Jogos|Modrinth|Modrinth.ModrinthApp
+Jogos|Playnite|Playnite.Playnite
+Jogos|RetroArch|Libretro.RetroArch
+Jogos|Dolphin|DolphinEmulator.Dolphin
+Jogos|Moonlight|MoonlightGameStreamingProject.Moonlight
+Jogos|PCSX2|PCSX2Team.PCSX2
+Social|Discord|Discord.Discord
+Social|Telegram|Telegram.TelegramDesktop
+Social|Signal|OpenWhisperSystems.Signal
+Social|Slack|SlackTechnologies.Slack
+Social|Zoom|Zoom.Zoom
+Social|Microsoft Teams|Microsoft.Teams
+Social|Element|Element.Element
+Mídia|Spotify|Spotify.Spotify
+Mídia|VLC|VideoLAN.VLC
+Mídia|OBS Studio|OBSProject.OBSStudio
+Mídia|Audacity|Audacity.Audacity
+Mídia|HandBrake|HandBrake.HandBrake
+Mídia|Blender|BlenderFoundation.Blender
+Mídia|GIMP|GIMP.GIMP.3
+Mídia|Krita|KDE.Krita
+Mídia|Inkscape|Inkscape.Inkscape
+Mídia|Kdenlive|KDE.Kdenlive
+Mídia|ShareX|ShareX.ShareX
+Mídia|CapCut|ByteDance.CapCut
+Mídia|Figma|Figma.Figma
+Mídia|FFmpeg|Gyan.FFmpeg
+Mídia|Plex|Plex.Plex
+Mídia|foobar2000|PeterPawlowski.foobar2000
+Mídia|TIDAL|TIDALMusicAS.TIDAL
+Mídia|AIMP|AIMP.AIMP
+Utilitários|7-Zip|7zip.7zip
+Utilitários|WinRAR|RARLab.WinRAR
+Utilitários|PowerToys|Microsoft.PowerToys
+Utilitários|Everything|voidtools.Everything
+Utilitários|WizTree|AntibodySoftware.WizTree
+Utilitários|TreeSize Free|JAMSoftware.TreeSize.Free
+Utilitários|Rufus|Rufus.Rufus
+Utilitários|CPU-Z|CPUID.CPU-Z
+Utilitários|GPU-Z|TechPowerUp.GPU-Z
+Utilitários|HWiNFO|REALiX.HWiNFO
+Utilitários|CrystalDiskInfo|CrystalDewWorld.CrystalDiskInfo
+Utilitários|CrystalDiskMark|CrystalDewWorld.CrystalDiskMark
+Utilitários|Bitwarden|Bitwarden.Bitwarden
+Utilitários|KeePassXC|KeePassXCTeam.KeePassXC
+Utilitários|LocalSend|LocalSend.LocalSend
+Utilitários|Syncthing|Syncthing.Syncthing
+Utilitários|qBittorrent|qBittorrent.qBittorrent
+Utilitários|EarTrumpet|File-New-Project.EarTrumpet
+Utilitários|Fan Control|Rem0o.FanControl
+Utilitários|Logitech G HUB|Logitech.GHUB
+Utilitários|Malwarebytes|Malwarebytes.Malwarebytes
+Utilitários|PeaZip|Giorgiotani.Peazip
+Utilitários|Revo Uninstaller|RevoUninstaller.RevoUninstaller
+Utilitários|VeraCrypt|IDRIX.VeraCrypt
+Utilitários|WinSCP|WinSCP.WinSCP
+Trabalho|ChatGPT|OpenAI.ChatGPT
+Trabalho|Claude|Anthropic.Claude
+Trabalho|AnyDesk|AnyDesk.AnyDesk
+Trabalho|TeamViewer|TeamViewer.TeamViewer
+Trabalho|Notion|Notion.Notion
+Trabalho|Obsidian|Obsidian.Obsidian
+Trabalho|LibreOffice|TheDocumentFoundation.LibreOffice
+Trabalho|OnlyOffice|ONLYOFFICE.DesktopEditors
+Trabalho|Sumatra PDF|SumatraPDF.SumatraPDF
+Trabalho|Acrobat Reader|Adobe.Acrobat.Reader.64-bit
+Trabalho|Google Drive|Google.GoogleDrive
+Trabalho|Dropbox|Dropbox.Dropbox
+Trabalho|OneDrive|Microsoft.OneDrive
+Trabalho|Joplin|Joplin.Joplin
+Dev|Visual Studio Code|Microsoft.VisualStudioCode
+Dev|Cursor|Anysphere.Cursor
+Dev|Git|Git.Git
+Dev|GitHub Desktop|GitHub.GitHubDesktop
+Dev|GitHub CLI|GitHub.cli
+Dev|Node.js LTS|OpenJS.NodeJS.LTS
+Dev|Python 3.13|Python.Python.3.13
+Dev|Docker Desktop|Docker.DockerDesktop
+Dev|Windows Terminal|Microsoft.WindowsTerminal
+Dev|PowerShell|Microsoft.PowerShell
+Dev|Notepad++|Notepad++.Notepad++
+Dev|Go|GoLang.Go
+Dev|Rustup|Rustlang.Rustup
+Dev|.NET SDK 8|Microsoft.DotNet.SDK.8
+Dev|Android Studio|Google.AndroidStudio
+Dev|Postman|Postman.Postman
+Dev|Sublime Text|SublimeHQ.SublimeText.4
+Dev|Deno|DenoLand.Deno
