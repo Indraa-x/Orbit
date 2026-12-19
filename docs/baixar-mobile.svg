@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48" role="img" aria-labelledby="t">
+  <title id="t">Baixar Orbit Mobile para Android 10 ou superior, ARM64, APK de 77 MB</title>
+  <defs>
+    <linearGradient id="b" x2="0%" y2="100%">
+      <stop stop-color="#11805f"/>
+      <stop offset="1" stop-color="#096849"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="247" height="47" rx="23.5" fill="url(#b)" stroke="#39ab86"/>
+  <path d="M31 14v13m-5-5 5 5 5-5m-13 6v2.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V28" fill="none" stroke="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="138" y="21" fill="white" font-weight="600" font-size="15">Baixar Orbit Mobile</text>
+    <text x="138" y="36" fill="#e0fff2" font-size="11.5">Android 10+ · ARM64 · 77 MB</text>
+  </g>
+</svg>

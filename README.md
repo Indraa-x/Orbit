@@ -1,8 +1,9 @@
 <div align="center">
   <img src="assets/Orbit-Clean.png" width="98" alt="Logo do Orbit" />
   <h1>Orbit</h1>
-  <p>Descubra o que ocupa espaço no seu PC, revise temporários e organize seus downloads.<br />Um aplicativo nativo para Windows, escrito em Rust.</p>
+  <p>Descubra o que ocupa espaço e organize seus downloads no Windows e no Android.</p>
   <p>
+    <a href="https://github.com/Indraa-x/Orbit/releases/download/mobile-v0.1.0-alpha.1/Orbit-Mobile-0.1.0-alpha.1-arm64-v8a.apk"><img src="docs/baixar-mobile.svg" width="248" alt="Baixar Orbit Mobile para Android 10 ou superior, ARM64, APK de 77 MB" /></a>
     <a href="https://github.com/Indraa-x/Orbit/releases/download/v2.0.0-alpha.10/Orbit-2.0.0-alpha.10.exe"><img src="docs/baixar.svg" width="248" alt="Baixar o Orbit para Windows x64" /></a>
   </p>
   <p>
